@@ -12,6 +12,7 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.105.1",
     "@vercel/node": "^5.7.15",
+    "now-php": "^0.0.10",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
